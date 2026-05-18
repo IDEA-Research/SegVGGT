@@ -1,0 +1,22 @@
+model:
+  _target_: segvggt.models.segvggt.SegVGGT
+  enable_camera: True
+  enable_depth: True
+  enable_point: False
+  enable_track: False
+  enable_semantic: 200
+  return_feature_maps_down_ratio: 2
+  enable_instance_seg: True
+  instance_query_num: 400
+  use_lora: True
+  lora_config:
+    rank: 32
+    alpha: 32.0
+    dropout: 0.0
+    target_frame_blocks: True
+    target_global_blocks: True
+    verbose: True
+  supervise_attend_frame: True
+  query_self_attention: True
+  query_sa_params:
+    mlp_ratio: 1.0
